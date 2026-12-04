@@ -37,7 +37,7 @@ All content on StoryCV (excluding content you upload) — including the website,
 By using StoryCV, you retain ownership of your uploaded or generated resume content, but you grant us a limited license to use it solely for the purpose of providing the Service.
 
 5. Payments and Subscriptions
-Some features of StoryCV are paid. We use Stripe to process payments securely. Prices may vary based on location (we use Parity Deals for fair pricing).
+Some features of StoryCV are paid. We use Stripe to process payments securely.
 All fees are listed in USD unless stated otherwise. Paid subscriptions are non-refundable unless required by law.
 
 6. Termination

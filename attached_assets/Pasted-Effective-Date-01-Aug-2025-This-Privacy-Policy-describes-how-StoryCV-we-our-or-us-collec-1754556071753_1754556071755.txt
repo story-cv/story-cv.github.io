@@ -11,13 +11,13 @@ We use your data for the following purposes:
 To provide and maintain our services
 To personalize your experience
 To communicate with you
-To process transactions and apply parity pricing
+Process transactions
 To analyze usage trends and improve functionality
 3. Storage and Security
 All data is stored securely on servers hosted by Digital Ocean. We implement technical and organizational measures to protect your information from unauthorized access, loss, or misuse.
 4. Sharing of Information
 We only share your information with third parties in the following cases:
-With service providers (Google, Stripe, Parity Deals, Digital Ocean) that assist in operating StoryCV
+With service providers (Google, Stripe, Digital Ocean) that assist in operating StoryCV
 As required by law or to protect our legal rights
 5. Your Data Rights
 You have the right to:
