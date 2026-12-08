@@ -11013,6 +11013,11 @@ header {
   background-color: #FFF8EA !important;
 }
 
+.mini-hero,
+.mini-hero .floating-card-cream {
+  background-color: #fdeddd !important;
+}
+
 .student-hero::before {
   display: none;
 }
