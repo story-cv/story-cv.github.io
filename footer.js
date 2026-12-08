@@ -7,9 +7,9 @@ function createFooter() {
                 <!-- Logo and Tagline -->
                 <div class="footer-brand">
                     <div class="footer-logo">
-                        <img src="/logo-with-text-light.svg" alt="Story.CV">
+                        <img src="/brand/logo/svg/storycv-lockup-cream.svg" alt="StoryCV">
                     </div>
-                    <p class="footer-tagline">You are not underqualified, you are underdescribed.</p>
+                    <p class="footer-tagline">For every chapter of your career.</p>
                 </div>
 
                 <!-- Social Media and CTA -->
@@ -48,9 +48,7 @@ function createFooter() {
 
             <!-- Made in Singapore -->
             <div class="footer-made-in">
-                <div class="made-in-singapore">
-                    Made with ❤️ in Singapore
-                </div>
+                <div class="made-in-singapore">Made in Singapore</div>
             </div>
 
             <!-- Business Details -->
