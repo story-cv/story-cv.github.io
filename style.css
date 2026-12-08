@@ -42,6 +42,15 @@
 
 /* CSS Custom Properties for Design System */
 :root {
+  /* Typography */
+  --font-primary: 'Onest', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+
+  /* Font Weights */
+  --font-weight-regular: 400;
+  --font-weight-medium: 500;
+  --font-weight-bold: 700;
+
+  /* Brand Design System Tokens */
   --font-sans: 'Onest', system-ui, sans-serif;
   --coral: #EE4E34;
   --coral-deep: #CF3A20;
@@ -66,7 +75,7 @@
   --illus-grey: #acacac;
   --illus-cloud: #f2f4f8;
 
-  /* Existing site variables mapped to the approved brand tokens. */
+  /* Color Palette - Mapped to Brand Tokens */
   --color-primary: var(--coral);
   --color-primary-hover: var(--coral-deep);
   --color-secondary: var(--ink-muted);
@@ -75,64 +84,35 @@
   --color-cream: var(--cream);
   --color-cream-light: var(--cream);
   --color-cream-dark: var(--sand);
+
+  /* Background Colors */
   --color-bg-primary: var(--surface);
   --color-bg-secondary: var(--cream);
   --color-bg-tertiary: var(--sand);
+
+  /* Text Colors */
   --color-text-primary: var(--ink);
   --color-text-secondary: var(--ink-muted);
   --color-text-muted: var(--ink-muted);
   --color-text-inverse: var(--surface);
+
+  /* Border Colors */
   --color-border: var(--line);
   --color-border-light: var(--sand);
+
+  /* Success/Error States */
   --color-success: var(--sage);
   --color-error: var(--ink);
   --color-warning: var(--sunflower-ink);
   --color-info: var(--ink-muted);
-  --shadow-card: 0 12px 32px rgba(56, 45, 37, 0.08);
-  --shadow-coral: 0 10px 28px rgba(238, 78, 52, 0.22);
-
-  /* Typography */
-  --font-primary: 'Onest', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
-
-  /* Font Weights */
-  --font-weight-regular: 400;
-  --font-weight-medium: 500;
-  --font-weight-bold: 700;
-
-  /* Color Palette - Light Mode */
-  --color-primary: #EE4E34;
-  --color-primary-hover: #d63824;
-  --color-secondary: #64748b;
-  --color-accent: #EE4E34;
-  --color-orange: #EE4E34;
-  --color-cream: #FCEDDA;
-
-  /* Background Colors */
-  --color-bg-primary: #ffffff;
-  --color-bg-secondary: #f8fafc;
-  --color-bg-tertiary: #f1f5f9;
-
-  /* Text Colors */
-  --color-text-primary: #2E2E2E;
-  --color-text-secondary: #475569;
-  --color-text-muted: #64748b;
-  --color-text-inverse: #ffffff;
-
-  /* Border Colors */
-  --color-border: #e2e8f0;
-  --color-border-light: #f1f5f9;
-
-  /* Success/Error States */
-  --color-success: #10b981;
-  --color-error: #ef4444;
-  --color-warning: #f59e0b;
-  --color-info: #3b82f6;
 
   /* Shadows */
-  --shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 0.05);
-  --shadow-md: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
-  --shadow-lg: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);
-  --shadow-xl: 0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);
+  --shadow-card: 0 12px 32px rgba(56, 45, 37, 0.08);
+  --shadow-coral: 0 10px 28px rgba(238, 78, 52, 0.28);
+  --shadow-sm: 0 1px 2px 0 rgba(56, 45, 37, 0.05);
+  --shadow-md: 0 4px 6px -1px rgba(56, 45, 37, 0.08), 0 2px 4px -2px rgba(56, 45, 37, 0.06);
+  --shadow-lg: 0 10px 15px -3px rgba(56, 45, 37, 0.08), 0 4px 6px -4px rgba(56, 45, 37, 0.06);
+  --shadow-xl: 0 12px 32px rgba(56, 45, 37, 0.08);
 
   /* Spacing Scale */
   --space-xs: 0.25rem;    /* 4px */
@@ -166,155 +146,6 @@
   --z-modal: 1040;
   --z-popover: 1050;
   --z-tooltip: 1060;
-}
-
-/* StoryCV brand refresh: warm marketing surfaces, espresso text, accessible actions. */
-::selection,
-::-moz-selection {
-  background: var(--sunflower-tint);
-  color: var(--ink);
-}
-
-body {
-  color: var(--ink);
-  background-color: var(--cream);
-}
-
-h1,
-h2,
-h3,
-h4,
-h5,
-h6 {
-  color: var(--ink);
-}
-
-p {
-  color: var(--ink-muted);
-}
-
-a {
-  color: var(--coral-deep);
-}
-
-a:hover {
-  color: var(--ink);
-}
-
-:focus-visible {
-  outline: 2px solid var(--ink);
-  outline-offset: 2px;
-}
-
-.header,
-header {
-  background-color: rgba(255, 248, 234, 0.96);
-  border-color: var(--sand);
-}
-
-.header-logo img {
-  height: 36px;
-}
-
-.section-wrapper {
-  background-color: var(--cream);
-}
-
-.floating-card,
-.floating-card-xl {
-  border-color: var(--sand);
-  box-shadow: var(--shadow-card);
-}
-
-.floating-card-gray {
-  background-color: var(--sand);
-}
-
-.floating-card-cream {
-  background-color: var(--cream);
-}
-
-.floating-card-white {
-  background-color: var(--surface);
-}
-
-.btn-primary,
-.footer-cta-button,
-.nav-cta,
-.pricing-cta-primary,
-.pricing-cta-button {
-  background: var(--coral-deep);
-  border-color: var(--coral-deep);
-  color: var(--on-coral);
-}
-
-.btn-primary:hover,
-.footer-cta-button:hover,
-.nav-cta:hover,
-.pricing-cta-primary:hover,
-.pricing-cta-button:hover {
-  background: var(--ink);
-  border-color: var(--ink);
-  color: var(--surface);
-}
-
-.footer {
-  background-color: var(--ink);
-  border-color: var(--ink);
-  color: var(--cream);
-}
-
-.footer :where(p, span, .made-in-singapore, .business-info, .business-details, .business-contact, .footer-copyright, .legal-separator) {
-  color: var(--cream);
-}
-
-.footer a:not(.footer-cta-button) {
-  color: var(--cream);
-}
-
-.footer a:not(.footer-cta-button):hover {
-  color: var(--sunflower-tint);
-}
-
-.footer-legal {
-  border-color: rgba(255, 248, 234, 0.28);
-}
-
-.footer .social-link {
-  background-color: transparent;
-  border-color: rgba(255, 248, 234, 0.4);
-  color: var(--cream);
-}
-
-.footer .social-link:hover {
-  background-color: var(--cream);
-  border-color: var(--cream);
-  color: var(--ink);
-}
-
-.pricing-hero,
-.about-hero,
-.student-hero,
-.article-hero,
-.article-body-section,
-.article-cta-section {
-  background: var(--cream);
-}
-
-.student-hero::before {
-  display: none;
-}
-
-.privacy-policy-main,
-.privacy-policy-wrapper,
-.terms-main,
-.terms-wrapper {
-  background-color: var(--cream);
-}
-
-mark {
-  background: var(--sunflower-tint);
-  color: var(--ink);
 }
 
 /* Removed dark mode - light mode only */
@@ -10844,8 +10675,8 @@ body.mobile-menu-open {
 .stevie-testimonial__quote mark {
   padding: 0 6px;
   border-radius: 6px;
-  background: #fcedda;
-  color: #2e2e2e;
+  background: var(--sunflower-tint);
+  color: var(--ink);
   -webkit-box-decoration-break: clone;
   box-decoration-break: clone;
 }
@@ -10863,8 +10694,8 @@ body.mobile-menu-open {
   flex: 0 0 52px;
   place-items: center;
   border-radius: 50%;
-  background: #fcedda;
-  color: #2e2e2e;
+  background: var(--sunflower-tint);
+  color: var(--ink);
   font-size: 20px;
   font-weight: 700;
 }
@@ -10875,14 +10706,14 @@ body.mobile-menu-open {
 }
 
 .stevie-testimonial__name {
-  color: #2e2e2e;
+  color: var(--ink);
   font-size: 18px;
   font-weight: 700;
   line-height: 1.3;
 }
 
 .stevie-testimonial__role {
-  color: #475569;
+  color: var(--ink-muted);
   font-size: 16px;
   line-height: 1.4;
 }
@@ -10897,7 +10728,7 @@ body.mobile-menu-open {
 
 .stevie-testimonial__note {
   margin: 0;
-  color: #475569;
+  color: var(--ink-muted);
   font-size: 14px;
   line-height: 1.4;
 }
@@ -11041,29 +10872,51 @@ header {
 }
 
 .btn-primary,
-.footer-cta-button,
-.nav-cta,
 .pricing-cta-primary,
-.pricing-cta-button {
+.about-cta-button {
+  background: var(--coral);
+  border-color: var(--coral);
+  color: var(--on-coral);
+  box-shadow: var(--shadow-coral);
+}
+
+.btn-primary:hover,
+.pricing-cta-primary:hover,
+.about-cta-button:hover {
   background: var(--coral-deep);
   border-color: var(--coral-deep);
   color: var(--on-coral);
 }
 
-.btn-primary:hover,
+.footer-cta-button,
+.nav-cta,
+.pricing-cta-button,
+.cookie-banner-btn-primary,
+.article-video-button {
+  background: var(--coral-deep);
+  border-color: var(--coral-deep);
+  color: var(--on-coral);
+}
+
 .footer-cta-button:hover,
 .nav-cta:hover,
-.pricing-cta-primary:hover,
-.pricing-cta-button:hover {
-  background: var(--ink);
-  border-color: var(--ink);
-  color: var(--surface);
+.pricing-cta-button:hover,
+.cookie-banner-btn-primary:hover,
+.article-video-button:hover {
+  background: #b8321a;
+  border-color: #b8321a;
+  color: var(--on-coral);
 }
 
 .footer {
   background-color: var(--ink);
   border-color: var(--ink);
   color: var(--cream);
+}
+
+.footer :focus-visible {
+  outline: 2px solid var(--cream);
+  outline-offset: 2px;
 }
 
 .footer :where(p, span, .made-in-singapore, .business-info, .business-details, .business-contact, .footer-copyright, .legal-separator) {
@@ -11094,6 +10947,9 @@ header {
   color: var(--ink);
 }
 
+.hero,
+.gir-hero,
+.cgpt-hero,
 .pricing-hero,
 .about-hero,
 .student-hero,

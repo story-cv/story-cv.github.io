@@ -1,6 +1,6 @@
 .scv-drafts {
   padding: 96px 20px;
-  background-color: #fbf8f3;
+  background-color: var(--cream, #FFF8EA);
   color: #382d25;
   font-family: var(--font-primary, 'Onest', sans-serif);
 }

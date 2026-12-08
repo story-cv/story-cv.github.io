@@ -29,7 +29,7 @@
 
 .cgpt-hero {
   padding: var(--space-4xl) 0 var(--space-3xl);
-  background-color: var(--color-bg-primary);
+  background-color: var(--cream, #FFF8EA);
   overflow: hidden;
 }
 

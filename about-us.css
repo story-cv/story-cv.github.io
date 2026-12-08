@@ -7,17 +7,17 @@
    ========================================================== */
 
 .ab {
-  --ab-ink: var(--color-text-primary, #2E2E2E);
-  --ab-ink-2: var(--color-text-secondary, #475569);
-  --ab-muted: var(--color-text-muted, #64748b);
-  --ab-accent: var(--color-primary, #EE4E34);
-  --ab-accent-hover: var(--color-primary-hover, #d63824);
-  --ab-cream: var(--color-cream, #FCEDDA);
-  --ab-cream-light: var(--color-cream-light, #FEF6EB);
-  --ab-line: var(--color-border, #e2e8f0);
-  --ab-line-warm: #f1dcc3;
-  --ab-bg: #ffffff;
-  --ab-ink-faded: #b3a08c; /* manifesto "unread" state, on cream */
+  --ab-ink: var(--ink, #382D25);
+  --ab-ink-2: var(--ink-muted, #6E655D);
+  --ab-muted: var(--ink-muted, #6E655D);
+  --ab-accent: var(--coral, #EE4E34);
+  --ab-accent-hover: var(--coral-deep, #CF3A20);
+  --ab-cream: var(--cream, #FFF8EA);
+  --ab-cream-light: var(--cream, #FFF8EA);
+  --ab-line: var(--line, #958675);
+  --ab-line-warm: var(--sand, #E8DCC8);
+  --ab-bg: var(--cream, #FFF8EA);
+  --ab-ink-faded: #958675; /* manifesto "unread" state, on cream */
   --ab-ease: cubic-bezier(.22, .61, .36, 1);
 
   display: block;
@@ -34,9 +34,9 @@
    is on /pricing. */
 :where(.ab) p { margin: 0; color: var(--ab-ink-2); }
 :where(.ab) :is(h1, h2, h3) { margin: 0; }
-:where(.ab) a:not([class]) { color: var(--ab-accent); text-underline-offset: 3px; }
-:where(.ab) a:not([class]):hover { color: var(--ab-accent-hover); text-decoration: underline; }
-.ab :focus-visible { outline: 2px solid var(--ab-accent); outline-offset: 3px; border-radius: 4px; }
+:where(.ab) a:not([class]) { color: var(--ab-accent-hover); text-underline-offset: 3px; }
+:where(.ab) a:not([class]):hover { color: var(--ab-ink); text-decoration: underline; }
+.ab :focus-visible { outline: 2px solid var(--ab-ink); outline-offset: 2px; border-radius: 4px; }
 
 /* ---------- Layout ---------- */
 .ab-wrap {
