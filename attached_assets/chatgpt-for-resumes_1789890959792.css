@@ -29,8 +29,12 @@
 
 .cgpt-hero {
   padding: var(--space-4xl) 0 var(--space-3xl);
-  background-color: var(--cream, #FFF8EA);
+  background-color: #FFFFFF;
   overflow: hidden;
+}
+
+.chatgpt-resumes-page main > .nathan-testimonial-section {
+  background-color: #FFF8EA !important;
 }
 
 .cgpt-hero-layout {

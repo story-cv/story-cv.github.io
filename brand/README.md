@@ -28,12 +28,12 @@ Apply this to the StoryCV site and app. This is a visual refresh: don't change f
 | ink (espresso) | #382D25 | Text (replaces near-black) |
 | ink-muted | #6E655D | Supporting text |
 | surface | #FFFFFF | App work area |
-| cream | #FFF8EA | Marketing background, app sidebar |
+| cream | #FFF8EA | At most one marketing-site highlight per page; app sidebar only |
 | sand | #E8DCC8 | Decorative borders |
 | line | #958675 | Input and control borders |
 
-- App: mostly white, cream sidebar, one coral action per screen (3% of the screen or less).
-- Marketing: cream background, sand cards, espresso dark sections.
+- App screens: white work area, cream sidebar only, one coral action per screen (3% of the screen or less).
+- Marketing website: about 80% white, at most 5% cream in one highlight section, about 10% espresso for text and footer, about 3% coral, and about 2% sand and sunflower combined. Cards are white with a 1px sand border. The header is white at 96% opacity with a sand bottom border.
 
 ### 4. Accessibility and states
 - Contrast matrix in `design-system/accessibility.md`.

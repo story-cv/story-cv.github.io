@@ -83,12 +83,12 @@
   --color-orange: var(--coral);
   --color-cream: var(--cream);
   --color-cream-light: var(--cream);
-  --color-cream-dark: var(--sand);
+  --color-cream-dark: var(--surface);
 
   /* Background Colors */
   --color-bg-primary: var(--surface);
-  --color-bg-secondary: var(--cream);
-  --color-bg-tertiary: var(--sand);
+  --color-bg-secondary: var(--surface);
+  --color-bg-tertiary: var(--surface);
 
   /* Text Colors */
   --color-text-primary: var(--ink);
@@ -192,7 +192,7 @@
 /* Floating card container */
 .floating-card {
   border-radius: 1.5rem;
-  border: 1px solid #e5e7eb;
+  border: 1px solid #E8DCC8;
   box-shadow: 0 20px 25px -5px rgb(0 0 0 / 0.08), 0 8px 10px -6px rgb(0 0 0 / 0.06);
   padding: var(--space-2xl) var(--space-xl);
   transition: box-shadow 0.3s ease, transform 0.3s ease;
@@ -206,20 +206,19 @@
 /* Extra large floating card for special sections */
 .floating-card-xl {
   border-radius: 2rem;
-  border: 1px solid #e5e7eb;
+  border: 1px solid #E8DCC8;
   box-shadow: 0 25px 50px -12px rgb(0 0 0 / 0.15);
   padding: var(--space-3xl) var(--space-2xl);
   transition: box-shadow 0.3s ease, transform 0.3s ease;
 }
 
-/* Card with cream background */
+/* Legacy card variants all use the white card surface now. */
 .floating-card-cream {
-  background-color: var(--color-cream);
+  background-color: #FFFFFF;
 }
 
-/* Card with light gray background */
 .floating-card-gray {
-  background-color: var(--color-bg-secondary);
+  background-color: #FFFFFF;
 }
 
 /* Card with white background */
@@ -10784,10 +10783,10 @@ body.mobile-menu-open {
   --color-orange: var(--coral);
   --color-cream: var(--cream);
   --color-cream-light: var(--cream);
-  --color-cream-dark: var(--sand);
+  --color-cream-dark: var(--surface);
   --color-bg-primary: var(--surface);
-  --color-bg-secondary: var(--cream);
-  --color-bg-tertiary: var(--sand);
+  --color-bg-secondary: var(--surface);
+  --color-bg-tertiary: var(--surface);
   --color-text-primary: var(--ink);
   --color-text-secondary: var(--ink-muted);
   --color-text-muted: var(--ink-muted);
@@ -10947,6 +10946,11 @@ header {
   color: var(--ink);
 }
 
+/* Current marketing-site colour proportions: white is the canvas;
+   cream is reserved for one intentional highlight section per page. */
+body,
+main,
+.ab,
 .hero,
 .gir-hero,
 .cgpt-hero,
@@ -10955,19 +10959,62 @@ header {
 .student-hero,
 .article-hero,
 .article-body-section,
-.article-cta-section {
-  background: var(--cream);
-}
-
-.student-hero::before {
-  display: none;
-}
-
+.article-cta-section,
+.section-wrapper,
 .privacy-policy-main,
 .privacy-policy-wrapper,
 .terms-main,
 .terms-wrapper {
-  background-color: var(--cream);
+  background: #FFFFFF !important;
+}
+
+main > section {
+  background: #FFFFFF !important;
+}
+
+.header,
+header {
+  background-color: rgba(255, 255, 255, 0.96) !important;
+  border-color: #E8DCC8;
+}
+
+/* Card surfaces stay white even when older page styles called them gray
+   or peach. Sand is used only as the thin card outline. */
+:is(
+  [class~="card"],
+  [class*="-card "],
+  [class$="-card"],
+  [class*="__card"],
+  .floating-card,
+  .floating-card-xl,
+  .floating-card-cream,
+  .floating-card-gray,
+  .floating-card-white,
+  .neal-testimonial,
+  .nathan-testimonial,
+  .stevie-testimonial__figure,
+  .testimonial-spotlight
+) {
+  background: #FFFFFF !important;
+  border: 1px solid #E8DCC8 !important;
+}
+
+.ab-section--tint,
+.ab-mission,
+.ab-close {
+  background-color: #FFFFFF !important;
+}
+
+/* One cream highlight on pages with a clear pricing or testimonial moment. */
+.stevie-testimonial,
+.gir-stevie-testimonial,
+.student-testimonial,
+.pricing-page main > .pricing-page-section {
+  background-color: #FFF8EA !important;
+}
+
+.student-hero::before {
+  display: none;
 }
 
 mark {

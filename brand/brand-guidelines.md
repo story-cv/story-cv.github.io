@@ -23,14 +23,15 @@ Every pairing is checked in the **Accessibility** section, which has the full co
 
 **Where each background goes**
 
-- **App:** the work area is plain `surface` (white). The sidebar and app chrome are `cream`. A full cream screen feels heavy, so never use cream as the main app canvas.
-- **Marketing (site, carousels, video):** `cream` background, with `sand` cards and `ink` dark sections.
-- Cards on white lift with `shadow-card` or a 1px `sand` border.
+- **App:** the work area and all non-sidebar surfaces are plain `surface` (white). The sidebar alone is `cream`. A full cream screen feels heavy, so never use cream as the main app canvas.
+- **Marketing website:** `surface` (white) is the page, hero, and section background. The header is white at 96% opacity with a `sand` bottom border. Cards are white with a 1px `sand` border; never fill cards with cream or sand.
+- Use `cream` (`#FFF8EA`) for at most one highlight section per page, such as a testimonial or pricing section. Keep white space between cream areas; do not let cream sections touch.
+- Keep dark `ink` (`#382D25`) sections for the footer. Other marketing materials may use the broader palette in their own layouts.
 
 **Proportions**
 
 - **App:** white, cream and sand about 80%, `ink` about 15% (mostly text), `coral` 3% or less (the one button), `sunflower-tint` 2% or less (highlights), `sage` only when something succeeds.
-- **Marketing:** cream and sand 45%, `ink` 25%, `coral` 15%, `sunflower` 10%, `sage` 5% at most (inside product shots).
+- **Marketing website:** white about 80%, cream up to 5%, espresso about 10% (text and footer), coral about 3%, and sand plus sunflower about 2% combined. Sage is for success states, not page backgrounds.
 
 **Coral: action**
 
@@ -73,8 +74,9 @@ Every pairing is checked in the **Accessibility** section, which has the full co
 
 ## Backgrounds and motifs
 
-- **Product screens:** plain `surface` (white), with a `cream` sidebar. No pattern, no motif, nothing behind the content. The one coral action carries the page.
-- **Marketing (banner, video, social):** `cream`, with `sunflower` blocks and `ink` sections for punch, and the dot grid as small 5×4 blocks in `dot-grid` at `dot-pitch`.
+- **Product screens:** plain `surface` (white) work area, with a `cream` sidebar only. No pattern, no motif, nothing behind the content. The one coral action carries the page.
+- **Marketing website:** white page, hero, and section backgrounds, with at most one cream highlight section per page. Keep the espresso footer. Use the dot grid only as small 5×4 blocks in `dot-grid` at `dot-pitch`.
+- **Other marketing materials:** `cream` may be the main ground, with `sunflower` blocks and `ink` sections for contrast.
 - No background circles or blobs. No gradient washes, no photos of people, no stock imagery.
 
 ## Logo
