@@ -14,7 +14,10 @@ function createHeader() {
             <div class="container">
                 <div class="header-content">
                     <a href="/" class="header-logo">
-                        <img src="/brand/logo/svg/storycv-lockup-primary.svg" alt="StoryCV">
+                        <picture>
+                            <source media="(max-width: 480px)" srcset="/logo/storycv-mark-coral.svg">
+                            <img src="/logo/storycv-lockup-primary.svg" alt="StoryCV">
+                        </picture>
                     </a>
                     <nav class="nav">
                         <button class="mobile-menu-toggle" aria-label="Toggle mobile menu" aria-expanded="false">

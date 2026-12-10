@@ -10848,6 +10848,10 @@ header {
   height: 36px;
 }
 
+.header-logo picture {
+  display: block;
+}
+
 .section-wrapper {
   background-color: var(--cream);
 }

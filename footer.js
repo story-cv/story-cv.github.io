@@ -7,7 +7,7 @@ function createFooter() {
                 <!-- Logo and Tagline -->
                 <div class="footer-brand">
                     <div class="footer-logo">
-                        <img src="/brand/logo/svg/storycv-lockup-cream.svg" alt="StoryCV">
+                        <img src="/logo/storycv-lockup-cream.svg" alt="StoryCV">
                     </div>
                     <p class="footer-tagline">For every chapter of your career.</p>
                 </div>
