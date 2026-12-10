@@ -40,6 +40,13 @@
   color: inherit;
 }
 
+.footer ::selection,
+.footer *::selection,
+.footer ::-moz-selection,
+.footer *::-moz-selection {
+  color: #EE4E34;
+}
+
 /* CSS Custom Properties for Design System */
 :root {
   /* Typography */
