@@ -52,68 +52,81 @@
     <link rel="stylesheet" href="style.css">
     <link rel="stylesheet" href="bullet-points-section.css">
 
-    <!-- Structured Data - Website -->
+    <!-- Structured Data: Organization, WebSite, and WebApplication -->
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
-      "@type": "WebSite",
-      "name": "StoryCV",
-      "alternateName": "Resume Bullet Points That Get Interviews.",
-      "url": "https://story.cv",
-      "description": "How to write resume bullet points that show results. StoryCV helps job seekers turn experience into strong, concise bullets recruiters actually read.",
-      "potentialAction": {
-        "@type": "SearchAction",
-        "target": "https://story.cv/?q={search_term_string}",
-        "query-input": "required name=search_term_string"
-      }
-    }
-    </script>
-
-    <!-- Structured Data - Professional Service -->
-    <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "ProfessionalService",
-      "name": "StoryCV",
-      "description": "AI-powered professional resume writing that interviews you to understand your story and creates compelling resumes that stand out.",
-      "url": "https://story.cv",
-      "serviceType": "Resume Writing Service",
-      "areaServed": "Worldwide",
-      "provider": {
-        "@type": "Organization",
-        "name": "StoryCV",
-        "founders": [
-          {
-            "@type": "Person",
-            "name": "Kavya",
-            "jobTitle": "Marketing & Product"
+      "@graph": [
+        {
+          "@type": "Organization",
+          "@id": "https://story.cv/#organization",
+          "name": "StoryCV",
+          "url": "https://story.cv",
+          "logo": {
+            "@type": "ImageObject",
+            "url": "https://story.cv/logo/storycv-lockup-primary.svg"
           },
-          {
-            "@type": "Person", 
-            "name": "Sagar",
-            "jobTitle": "Product & Tech"
-          }
-        ]
-      },
-      "hasOfferCatalog": {
-        "@type": "OfferCatalog",
-        "name": "Resume Writing Services",
-        "itemListElement": [
-          {
-            "@type": "Offer",
-            "itemOffered": {
-              "@type": "Service",
-              "name": "Professional Resume Writing",
-              "description": "AI-powered resume writing with personalized interviews to extract your story and professional rewriting."
+          "sameAs": [
+            "https://x.com/story_cv_"
+          ],
+          "founder": [
+            {
+              "@type": "Person",
+              "name": "Kavya",
+              "jobTitle": "Marketing & Product"
             },
-            "priceSpecification": {
-              "@type": "PriceSpecification",
-              "price": "79",
-              "priceCurrency": "USD"
+            {
+              "@type": "Person",
+              "name": "Sagar",
+              "jobTitle": "Product & Tech"
             }
+          ],
+          "contactPoint": {
+            "@type": "ContactPoint",
+            "email": "write@story.cv",
+            "contactType": "customer service"
           }
-        ]
-      }
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://story.cv/#website",
+          "name": "StoryCV",
+          "alternateName": "Resume Bullet Points That Get Interviews.",
+          "url": "https://story.cv",
+          "description": "How to write resume bullet points that show results. StoryCV helps job seekers turn experience into strong, concise bullets recruiters actually read.",
+          "publisher": {
+            "@id": "https://story.cv/#organization"
+          }
+        },
+        {
+          "@type": "WebApplication",
+          "@id": "https://write.story.cv/#webapplication",
+          "name": "StoryCV",
+          "description": "A guided AI resume-writing web app that interviews you about your experience and turns your answers into compelling resume bullets.",
+          "url": "https://write.story.cv",
+          "applicationCategory": "BusinessApplication",
+          "operatingSystem": "Web browser",
+          "publisher": {
+            "@id": "https://story.cv/#organization"
+          },
+          "offers": [
+            {
+              "@type": "Offer",
+              "name": "Free start",
+              "price": "0",
+              "priceCurrency": "USD",
+              "description": "Two finished resume bullets, written from your answers."
+            },
+            {
+              "@type": "Offer",
+              "name": "One-week pass",
+              "price": "10",
+              "priceCurrency": "USD",
+              "description": "One week of access to rewrite your entire resume."
+            }
+          ]
+        }
+      ]
     }
     </script>
 
@@ -180,27 +193,6 @@
           }
         }
       ]
-    }
-    </script>
-    <!-- Global Schemas -->
-    <script type="application/ld+json">
-    {
-        "@context": "https://schema.org",
-        "@type": "Organization",
-        "name": "StoryCV",
-        "url": "https://story.cv",
-        "logo": {
-            "@type": "ImageObject",
-            "url": "https://story.cv/logo/storycv-lockup-primary.svg"
-        },
-        "sameAs": [
-            "https://x.com/story_cv_"
-        ],
-        "contactPoint": {
-            "@type": "ContactPoint",
-            "email": "write@story.cv",
-            "contactType": "customer service"
-        }
     }
     </script>
 </head>

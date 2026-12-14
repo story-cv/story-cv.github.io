@@ -62,7 +62,7 @@ Preferred communication style: Simple, everyday language.
 - **Static Files**: All existing static pages served via FastAPI catch-all route
 
 ### Technical Implementations
-- **SEO Optimization**: Comprehensive meta tags, structured data (Website, ProfessionalService, FAQPage schema markup), and social media meta tags.
+- **SEO Optimization**: Comprehensive meta tags, structured data (WebSite, Organization, WebApplication, and FAQPage schema markup), and social media meta tags.
 - **Accessibility**: Focus on clean typography, readable font sizes, mobile-friendly interactions, and full ARIA support for accordion elements (aria-expanded, aria-controls).
 
 ## Blog Image Specifications
